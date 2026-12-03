@@ -175,19 +175,19 @@
 }
 
 @theme {
-  --container-measure-body: 48ch;
+  --container-measure-body: 31.8em;
 }
 
 @theme {
-  --container-measure-heading: 35ch;
+  --container-measure-heading: 23.2em;
 }
 
 @theme {
-  --container-measure-hero: 24ch;
+  --container-measure-hero: 15.9em;
 }
 
 @theme {
-  --container-measure-summary: 44ch;
+  --container-measure-summary: 29.15em;
 }
 
 @theme {
