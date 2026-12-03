@@ -8,7 +8,7 @@ export const metadata: Metadata = {
 
 const NotFound = () => (
   <main>
-    <NotFoundPage className="min-h-dvh justify-center" />
+    <NotFoundPage className="min-h-svh justify-center" />
   </main>
 );
 

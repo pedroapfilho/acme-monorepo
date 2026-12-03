@@ -15,6 +15,19 @@
 
   html {
     scrollbar-gutter: stable;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  a,
+  button,
+  summary,
+  label,
+  [role="button"] {
+    touch-action: manipulation;
+  }
+
+  a:active {
+    opacity: 0.7;
   }
 
   ::-webkit-scrollbar {
@@ -152,6 +165,14 @@
   }
   body {
     @apply bg-background text-foreground;
+  }
+}
+
+@media (pointer: coarse) {
+  input,
+  select,
+  textarea {
+    font-size: max(1rem, 16px);
   }
 }
 

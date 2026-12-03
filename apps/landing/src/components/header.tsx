@@ -53,7 +53,7 @@ const Header = () => {
           </a>
         </div>
         <details className="relative ml-auto md:hidden" ref={mobileNavigationRef}>
-          <summary className="relative flex size-11 list-none items-center justify-center rounded-lg border border-border marker:content-none">
+          <summary className="relative flex size-11 list-none items-center justify-center rounded-lg border border-border select-none marker:content-none active:bg-muted">
             <Menu aria-hidden="true" />
             <span
               aria-hidden="true"
