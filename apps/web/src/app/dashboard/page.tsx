@@ -49,9 +49,7 @@ const DashboardContent = async () => {
             <dt className="text-xs font-medium tracking-wide text-muted-foreground uppercase">
               Name
             </dt>
-            <dd className="text-sm wrap-anywhere text-foreground" dir="auto">
-              {session.user.name}
-            </dd>
+            <dd className="text-sm wrap-anywhere text-foreground">{session.user.name}</dd>
           </div>
         )}
       </dl>
