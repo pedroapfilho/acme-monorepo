@@ -36,13 +36,16 @@ const Header = () => {
           className="flex items-center gap-6 text-sm text-muted-foreground max-md:hidden"
         >
           {SECTIONS.map(({ id, label }) => (
-            <Link className="hover:text-foreground" href={`/#${id}`} key={id}>
+            <Link className="transition-colors hover:text-foreground" href={`/#${id}`} key={id}>
               {label}
             </Link>
           ))}
         </nav>
         <div className="ml-auto flex items-center gap-4 text-sm max-md:hidden">
-          <a className="text-muted-foreground hover:text-foreground" href={webAppUrl("/login")}>
+          <a
+            className="text-muted-foreground transition-colors hover:text-foreground"
+            href={webAppUrl("/login")}
+          >
             Sign in
           </a>
           <a
@@ -63,11 +66,11 @@ const Header = () => {
           </summary>
           <nav
             aria-label="Mobile"
-            className="absolute top-full right-0 mt-2 grid min-w-56 gap-1 rounded-xl border border-border bg-background p-2 text-base shadow-lg"
+            className="absolute top-full right-0 mt-2 grid min-w-56 origin-top-right gap-1 rounded-xl border border-border bg-background p-2 text-base shadow-lg transition duration-150 ease-out starting:scale-95 starting:opacity-0"
           >
             {SECTIONS.map(({ id, label }) => (
               <Link
-                className="rounded-lg px-3 py-2 hover:bg-muted"
+                className="rounded-lg px-3 py-2 transition-colors hover:bg-muted"
                 href={`/#${id}`}
                 key={id}
                 onClick={handleSectionClick}
@@ -75,10 +78,16 @@ const Header = () => {
                 {label}
               </Link>
             ))}
-            <a className="rounded-lg px-3 py-2 hover:bg-muted" href={webAppUrl("/login")}>
+            <a
+              className="rounded-lg px-3 py-2 transition-colors hover:bg-muted"
+              href={webAppUrl("/login")}
+            >
               Sign in
             </a>
-            <a className="rounded-lg px-3 py-2 hover:bg-muted" href={webAppUrl("/register")}>
+            <a
+              className="rounded-lg px-3 py-2 transition-colors hover:bg-muted"
+              href={webAppUrl("/register")}
+            >
               Get started
             </a>
           </nav>
