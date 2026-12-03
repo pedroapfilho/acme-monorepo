@@ -32,8 +32,8 @@ const RecoverForm = () => {
       <div className="flex flex-col items-center gap-2 text-center">
         <p className="font-semibold">Check your email</p>
         <p className="text-sm text-muted-foreground">
-          If <span className="font-medium text-foreground">{submittedEmail}</span> matches an
-          account, we&apos;ve sent a link to reset your password.
+          If <span className="font-medium wrap-anywhere text-foreground">{submittedEmail}</span>{" "}
+          matches an account, we&apos;ve sent a link to reset your password.
         </p>
         <p className="text-sm text-muted-foreground">
           Back to{" "}
