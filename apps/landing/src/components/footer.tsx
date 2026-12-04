@@ -39,14 +39,14 @@ const Footer = async () => {
           className="grid grid-cols-2 gap-x-12 gap-y-3 text-base font-normal text-muted-foreground sm:text-sm md:grid-cols-1"
         >
           {SECTIONS.map(({ id, label }) => (
-            <Link className="hover:text-foreground" href={`/#${id}`} key={id}>
+            <Link className="transition-colors hover:text-foreground" href={`/#${id}`} key={id}>
               {label}
             </Link>
           ))}
-          <a className="hover:text-foreground" href={webAppUrl("/login")}>
+          <a className="transition-colors hover:text-foreground" href={webAppUrl("/login")}>
             Sign in
           </a>
-          <a className="hover:text-foreground" href={webAppUrl("/register")}>
+          <a className="transition-colors hover:text-foreground" href={webAppUrl("/register")}>
             Get started
           </a>
         </nav>

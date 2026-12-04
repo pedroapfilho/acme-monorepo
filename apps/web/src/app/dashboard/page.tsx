@@ -21,7 +21,12 @@ const DashboardContent = async () => {
         <div className="flex flex-col gap-2">
           <h1 className="text-3xl font-semibold tracking-tight">Dashboard</h1>
           <p className="text-sm text-muted-foreground">
-            Welcome back{session.user.name ? `, ${session.user.name}` : ""}
+            Welcome back
+            {session.user.name && (
+              <>
+                , <bdi>{session.user.name}</bdi>
+              </>
+            )}
           </p>
         </div>
         <Link
@@ -37,14 +42,14 @@ const DashboardContent = async () => {
           <dt className="text-xs font-medium tracking-wide text-muted-foreground uppercase">
             Email
           </dt>
-          <dd className="text-sm text-foreground">{session.user.email}</dd>
+          <dd className="text-sm wrap-anywhere text-foreground">{session.user.email}</dd>
         </div>
         {session.user.name && (
           <div className="flex flex-col gap-1">
             <dt className="text-xs font-medium tracking-wide text-muted-foreground uppercase">
               Name
             </dt>
-            <dd className="text-sm text-foreground">{session.user.name}</dd>
+            <dd className="text-sm wrap-anywhere text-foreground">{session.user.name}</dd>
           </div>
         )}
       </dl>

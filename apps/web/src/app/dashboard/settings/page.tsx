@@ -85,7 +85,7 @@ const SettingsContent = async () => {
             <h2>Email</h2>
           </CardTitle>
           <CardDescription>
-            Signed in as <span className="font-medium">{session.user.email}</span>.
+            Signed in as <span className="font-medium wrap-anywhere">{session.user.email}</span>.
           </CardDescription>
         </CardHeader>
         <CardContent>
@@ -119,6 +119,7 @@ const SettingsContent = async () => {
                 {sortedSessions.map((activeSession) => {
                   const isCurrent = activeSession.token === currentToken;
                   const ipAddress = activeSession.ipAddress ?? "";
+                  const userAgent = activeSession.userAgent ?? "";
 
                   return (
                     <li
@@ -126,10 +127,13 @@ const SettingsContent = async () => {
                       key={activeSession.id}
                     >
                       <div className="flex min-w-0 flex-col gap-1">
-                        <p className="truncate text-sm text-foreground">
-                          {activeSession.userAgent ?? "Unknown device"}
+                        <p
+                          className="truncate text-sm text-foreground"
+                          title={userAgent === "" ? undefined : userAgent}
+                        >
+                          {userAgent === "" ? "Unknown device" : userAgent}
                         </p>
-                        <p className="text-xs text-muted-foreground">
+                        <p className="text-xs wrap-anywhere text-muted-foreground">
                           {ipAddress === "" ? "" : `${ipAddress} · `}
                           Started {sessionDateFormat.format(new Date(activeSession.createdAt))}
                         </p>

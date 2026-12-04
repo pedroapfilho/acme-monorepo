@@ -20,11 +20,9 @@ const ResetPasswordSkeleton = () => (
       <Skeleton className="h-5 w-56" />
     </CardHeader>
     <CardContent aria-hidden className="flex flex-col gap-5">
-      <div className="grid grid-cols-2 gap-4">
-        <Skeleton className="h-8" />
-        <Skeleton className="h-8" />
-      </div>
-      <Skeleton className="h-8" />
+      <Skeleton className="h-22" />
+      <Skeleton className="h-15" />
+      <Skeleton className="h-15" />
     </CardContent>
   </>
 );

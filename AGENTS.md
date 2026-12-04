@@ -133,7 +133,7 @@ The `dev` scripts and the e2e workflow's `WEB_APP_URL` must stay literal; `packa
 
 ### Root layouts
 
-- Both Next apps render `SkipLink` from `@repo/ui/compositions/skip-link`, put `MAIN_CONTENT_ID` from `@repo/ui/lib/main-content` on the element it jumps to, and re-export `viewport` from `@repo/ui/lib/viewport`.
+- Both Next apps render `SkipLink` from `@repo/ui/compositions/skip-link`, put `MAIN_CONTENT_ID` from `@repo/ui/lib/main-content` on the element it jumps to, and re-export a viewport from `@repo/ui/lib/viewport`: `viewport` in `web`, which follows the system theme, and `lightViewport` in `landing`, which is light only.
 - Both `next.config.ts` files spread `baseNextConfig("<app>")` from `@repo/config-next`, a synced package: the compiler and navigation flags, the security headers and the dev origins. An app's own `experimental` settings go in its second argument.
 
 ### Errors
