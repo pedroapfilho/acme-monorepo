@@ -27,12 +27,14 @@ const AppForm = ({ children, submission }: { children: ReactNode; submission: Fo
       void submission.submit();
     }}
   >
-    <FormAlert message={submission.errorMessage} />
-    <PendingContext value={submission.isPending}>
-      <RequiredFieldsContext value={submission.requiredFields}>
-        <FieldGroup>{children}</FieldGroup>
-      </RequiredFieldsContext>
-    </PendingContext>
+    <div className="flex flex-col gap-5">
+      <FormAlert message={submission.errorMessage} />
+      <PendingContext value={submission.isPending}>
+        <RequiredFieldsContext value={submission.requiredFields}>
+          <FieldGroup>{children}</FieldGroup>
+        </RequiredFieldsContext>
+      </PendingContext>
+    </div>
   </ClientReadyForm>
 );
 

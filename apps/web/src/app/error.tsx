@@ -9,7 +9,7 @@ const AppRouteError = (props: ErrorBoundaryProps) => (
   <main>
     <RouteError
       {...props}
-      className="min-h-dvh justify-center"
+      className="min-h-svh justify-center"
       description="An unexpected error occurred. Please try again. If it keeps happening, refresh the page or come back in a few minutes."
       report={reportError}
     />

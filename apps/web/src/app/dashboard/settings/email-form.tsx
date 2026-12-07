@@ -32,8 +32,9 @@ const EmailForm = ({ currentEmail }: Props) => {
       <output aria-live="polite" className="block space-y-1">
         <span className="block font-medium">Confirm the change</span>
         <span className="block text-sm text-muted-foreground">
-          We sent a confirmation link to <span className="font-medium">{currentEmail}</span>. Click
-          it to continue the email change.
+          We sent a confirmation link to{" "}
+          <span className="font-medium wrap-anywhere">{currentEmail}</span>. Click it to continue
+          the email change.
         </span>
       </output>
     );

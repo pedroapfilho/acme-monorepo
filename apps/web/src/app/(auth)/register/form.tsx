@@ -43,8 +43,9 @@ const RegisterForm = ({ searchParams }: Props) => {
       <output aria-live="polite" className="block space-y-1 text-center">
         <span className="block font-medium">Check your email</span>
         <span className="block text-sm text-muted-foreground">
-          We sent a verification link to <span className="font-medium">{sentToEmail}</span>. Click
-          it to verify your account and sign in.
+          We sent a verification link to{" "}
+          <span className="font-medium wrap-anywhere">{sentToEmail}</span>. Click it to verify your
+          account and sign in.
         </span>
       </output>
     );
@@ -62,23 +63,21 @@ const RegisterForm = ({ searchParams }: Props) => {
         {(field) => <field.TextField autoComplete="email" label="Email" type="email" />}
       </form.AppField>
 
-      <div className="grid grid-cols-2 gap-4">
-        <form.AppField name="password">
-          {(field) => (
-            <field.TextField
-              autoComplete="new-password"
-              description={newPassword.description}
-              label="Password"
-              type="password"
-            />
-          )}
-        </form.AppField>
-        <form.AppField name="confirmPassword">
-          {(field) => (
-            <field.TextField autoComplete="new-password" label="Confirm Password" type="password" />
-          )}
-        </form.AppField>
-      </div>
+      <form.AppField name="password">
+        {(field) => (
+          <field.TextField
+            autoComplete="new-password"
+            description={newPassword.description}
+            label="Password"
+            type="password"
+          />
+        )}
+      </form.AppField>
+      <form.AppField name="confirmPassword">
+        {(field) => (
+          <field.TextField autoComplete="new-password" label="Confirm Password" type="password" />
+        )}
+      </form.AppField>
 
       <Field>
         <SubmitButton pendingLabel="Creating account…">Create account</SubmitButton>

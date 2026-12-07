@@ -15,6 +15,19 @@
 
   html {
     scrollbar-gutter: stable;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  a,
+  button,
+  summary,
+  label,
+  [role="button"] {
+    touch-action: manipulation;
+  }
+
+  a:active {
+    opacity: 0.7;
   }
 
   ::-webkit-scrollbar {
@@ -155,6 +168,14 @@
   }
 }
 
+@media (pointer: coarse) {
+  input,
+  select,
+  textarea {
+    font-size: max(1rem, 16px);
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,
@@ -175,23 +196,27 @@
 }
 
 @theme {
-  --container-measure-body: 48ch;
+  --container-measure-body: 31.8em;
 }
 
 @theme {
-  --container-measure-heading: 35ch;
+  --container-measure-heading: 23.2em;
 }
 
 @theme {
-  --container-measure-hero: 24ch;
+  --container-measure-hero: 15.9em;
 }
 
 @theme {
-  --container-measure-summary: 44ch;
+  --container-measure-summary: 29.15em;
 }
 
 @theme {
   --text-control: 0.8rem;
+}
+
+@theme {
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
 }
 
 @utility card-spacing {

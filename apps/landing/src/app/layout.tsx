@@ -12,7 +12,7 @@ import { Footer } from "@/components/footer";
 import { Header } from "@/components/header";
 import { LONG_DESCRIPTION, SHORT_DESCRIPTION, TWITTER_HANDLE } from "@/lib/site";
 
-export { viewport } from "@repo/ui/lib/viewport";
+export { lightViewport as viewport } from "@repo/ui/lib/viewport";
 
 const metadata = {
   description: LONG_DESCRIPTION,
@@ -53,7 +53,7 @@ const RootLayout = ({ children }: { children: React.ReactNode }) => {
     <html lang="en-US" suppressHydrationWarning>
       <body
         className={cn(
-          "relative isolate flex min-h-dvh flex-col font-sans text-foreground antialiased",
+          "relative isolate flex min-h-svh flex-col font-sans text-foreground antialiased",
           geist.variable,
           geistMono.variable,
         )}

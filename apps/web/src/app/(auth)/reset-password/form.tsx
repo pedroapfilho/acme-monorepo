@@ -63,27 +63,25 @@ const NewPasswordForm = ({ token }: { token: string }) => {
       </CardHeader>
       <CardContent>
         <AppForm submission={submission}>
-          <div className="grid grid-cols-2 gap-4">
-            <form.AppField name="password">
-              {(field) => (
-                <field.TextField
-                  autoComplete="new-password"
-                  description={newPassword.description}
-                  label="New password"
-                  type="password"
-                />
-              )}
-            </form.AppField>
-            <form.AppField name="confirmPassword">
-              {(field) => (
-                <field.TextField
-                  autoComplete="new-password"
-                  label="Confirm password"
-                  type="password"
-                />
-              )}
-            </form.AppField>
-          </div>
+          <form.AppField name="password">
+            {(field) => (
+              <field.TextField
+                autoComplete="new-password"
+                description={newPassword.description}
+                label="New password"
+                type="password"
+              />
+            )}
+          </form.AppField>
+          <form.AppField name="confirmPassword">
+            {(field) => (
+              <field.TextField
+                autoComplete="new-password"
+                label="Confirm password"
+                type="password"
+              />
+            )}
+          </form.AppField>
 
           <Field>
             <SubmitButton pendingLabel="Resetting…">Reset password</SubmitButton>
