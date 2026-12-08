@@ -40,6 +40,7 @@
     "oxlint": "^1.94.0",
     "oxlint-config-awesomeness": "^5.3.0",
     "oxlint-plugin-react-doctor": "^0.9.14",
+    "systomic": "^0.4.0",
     "tsrs": "0.25.0-ts7.1.0-beta",
     "turbo": "^2.11.3",
     "zod": "^4.6.7",

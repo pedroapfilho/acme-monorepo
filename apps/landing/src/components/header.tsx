@@ -70,7 +70,7 @@ const Header = () => {
           >
             {SECTIONS.map(({ id, label }) => (
               <Link
-                className="rounded-lg px-3 py-2 transition-colors hover:bg-muted"
+                className="rounded-sm px-3 py-2 transition-colors hover:bg-muted"
                 href={`/#${id}`}
                 key={id}
                 onClick={handleSectionClick}
@@ -79,13 +79,13 @@ const Header = () => {
               </Link>
             ))}
             <a
-              className="rounded-lg px-3 py-2 transition-colors hover:bg-muted"
+              className="rounded-sm px-3 py-2 transition-colors hover:bg-muted"
               href={webAppUrl("/login")}
             >
               Sign in
             </a>
             <a
-              className="rounded-lg px-3 py-2 transition-colors hover:bg-muted"
+              className="rounded-sm px-3 py-2 transition-colors hover:bg-muted"
               href={webAppUrl("/register")}
             >
               Get started
