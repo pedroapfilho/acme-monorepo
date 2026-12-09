@@ -13,6 +13,7 @@
   "ignoreDependencies": [
     "eslint-plugin-*",
     "@shadcn/lint",
+    "outtrue",
     "systomic",
     "better-auth",
     "hono",
