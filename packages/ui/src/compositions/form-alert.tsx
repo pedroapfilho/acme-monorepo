@@ -10,7 +10,7 @@ const FormAlert = ({ className, message, ...props }: FormAlertProps) =>
   message === null ? null : (
     <p
       className={cn(
-        "rounded-lg border border-destructive/30 bg-destructive/5 px-3 py-2 text-sm text-destructive",
+        "rounded-lg border border-destructive/30 bg-destructive/5 px-3 py-2 text-sm text-destructive transition-opacity duration-200 ease-out starting:opacity-0",
         className,
       )}
       data-slot="form-alert"
