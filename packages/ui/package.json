@@ -22,11 +22,11 @@
     "clean": "rm -rf .turbo && rm -rf node_modules"
   },
   "dependencies": {
-    "@base-ui/react": "^1.8.0",
+    "@base-ui/react": "^1.9.0",
     "@tanstack/react-form": "^1.33.5",
     "class-variance-authority": "^0.7.1",
-    "cn": "^0.4.0",
-    "lucide-react": "^1.48.0",
+    "cn": "^0.5.2",
+    "lucide-react": "^1.79.0",
     "next-themes": "^0.4.6",
     "shadcn": "^4.23.0",
     "sonner": "^2.0.8",
@@ -36,15 +36,15 @@
   "devDependencies": {
     "@repo/config-vitest": "workspace:*",
     "@repo/typescript-config": "workspace:*",
-    "@tailwindcss/postcss": "^4.3.3",
+    "@tailwindcss/postcss": "^4.3.5",
     "@testing-library/react": "^16.3.3",
     "@types/react": "^19.3.0",
     "next": "^16.4.6",
-    "postcss": "^8.5.28",
-    "react-dom": "^19.3.0",
-    "tailwindcss": "^4.3.3",
+    "postcss": "^8.5.33",
+    "react-dom": "^19.3.1",
+    "tailwindcss": "^4.3.5",
     "typescript": "^7.0.2",
-    "vitest": "^5.0.1"
+    "vitest": "^5.1.1"
   },
   "peerDependencies": {
     "next": "^16.0.0",
