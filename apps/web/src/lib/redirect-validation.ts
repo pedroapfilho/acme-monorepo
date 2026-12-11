@@ -1,5 +1,5 @@
-import type { routes } from "./routes";
 import { HOME_PATH } from "./routes";
+import type { routes } from "./routes";
 
 const ANCHOR_ORIGIN = "https://anchor.invalid";
 

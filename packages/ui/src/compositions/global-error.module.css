@@ -7,14 +7,7 @@
   background-color: light-dark(#ffffff, #0a0a0a);
   color: light-dark(#0a0a0a, #fafafa);
   display: flex;
-  font-family:
-    system-ui,
-    -apple-system,
-    "Segoe UI",
-    Roboto,
-    "Helvetica Neue",
-    Arial,
-    sans-serif;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   justify-content: center;
   margin: 0;
   min-height: 100svh;

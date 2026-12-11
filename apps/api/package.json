@@ -24,9 +24,9 @@
     "@repo/portless-env": "workspace:*",
     "@scalar/hono-api-reference": "^0.12.5",
     "@scalar/openapi-to-markdown": "^0.6.0",
-    "better-auth": "^1.7.20",
-    "dotenv": "^17.4.2",
-    "hono": "^4.13.9",
+    "better-auth": "^1.7.28",
+    "dotenv": "^18.0.10",
+    "hono": "^4.13.21",
     "hono-rate-limiter": "^0.5.4",
     "zod": "^4.6.7"
   },
@@ -35,10 +35,10 @@
     "@repo/typescript-config": "workspace:*",
     "@rollup/plugin-alias": "^6.0.0",
     "@total-typescript/ts-reset": "^0.6.1",
-    "@types/node": "^26.6.2",
+    "@types/node": "^26.6.6",
     "tsdown": "^0.23.0",
     "typescript": "^7.0.2",
-    "vitest": "^5.0.1",
-    "zod-compiler": "^2.0.7"
+    "vitest": "^5.1.1",
+    "zod-compiler": "^2.0.14"
   }
 }
